@@ -15,7 +15,7 @@ The core of this project involves:
 This project relies on several key technologies.
 
 ### Core Libraries
--   **Unsloth**: A powerful library for fast and memory-efficient fine-tuning of LLMs. It significantly reduces the hardware requirements for training.
+-   **Unsloth**: A powerful library for fast and memory-efficient fine-tuning of LLMs. It significantly reduces the hardware requirements for training. For some models, it can achieve 2x training speed.
 -   **Ollama**: A tool for running and managing LLMs locally. It's used here to serve and test the final fine-tuned model.
 
 ### System Requirements
