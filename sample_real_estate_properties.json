@@ -1,0 +1,3002 @@
+[
+    {
+        "prompt": "Located in the heart of the city, Property #1 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 1,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #2 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 2,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #3 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 3,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #4 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 4,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #5 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 5,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #6 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 6,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #7 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 7,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #8 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 8,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #9 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 9,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #10 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 10,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #11 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 11,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #12 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 12,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #13 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 13,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #14 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 14,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #15 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 15,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #16 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 16,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #17 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 17,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #18 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 18,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #19 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 19,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #20 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 20,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #21 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 21,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #22 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 22,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #23 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 23,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #24 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 24,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #25 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 25,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #26 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 26,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #27 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 27,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #28 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 28,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #29 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 29,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #30 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 30,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #31 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 31,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #32 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 32,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #33 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 33,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #34 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 34,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #35 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 35,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #36 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 36,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #37 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 37,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #38 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 38,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #39 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 39,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #40 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 40,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #41 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 41,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #42 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 42,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #43 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 43,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #44 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 44,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #45 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 45,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #46 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 46,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #47 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 47,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #48 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 48,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #49 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 49,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #50 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 50,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #51 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 51,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #52 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 52,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #53 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 53,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #54 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 54,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #55 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 55,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #56 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 56,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #57 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 57,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #58 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 58,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #59 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 59,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #60 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 60,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #61 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 61,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #62 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 62,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #63 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 63,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #64 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 64,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #65 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 65,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #66 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 66,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #67 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 67,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #68 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 68,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #69 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 69,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #70 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 70,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #71 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 71,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #72 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 72,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #73 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 73,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #74 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 74,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #75 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 75,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #76 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 76,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #77 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 77,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #78 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 78,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #79 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 79,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #80 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 80,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #81 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 81,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #82 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 82,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #83 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 83,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #84 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 84,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #85 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 85,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #86 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 86,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #87 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 87,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #88 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 88,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #89 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 89,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #90 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 90,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #91 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 91,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #92 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 92,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #93 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 93,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #94 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 94,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #95 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 95,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #96 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 96,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #97 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 97,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #98 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 98,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #99 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 99,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    },
+    {
+        "prompt": "Located in the heart of the city, Property #100 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
+        "response": {
+            "id": 100,
+            "type": "Apartment",
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "size_sqft": 1200,
+            "floor": 5,
+            "features": [
+                "Open-concept kitchen",
+                "Stainless steel appliances",
+                "Hardwood flooring",
+                "Private balcony",
+                "Skyline views"
+            ],
+            "amenities": [
+                "Fitness center",
+                "Rooftop pool",
+                "24/7 concierge"
+            ],
+            "price_usd": 450000,
+            "location": "Downtown",
+            "proximity": [
+                "Shops",
+                "Restaurants",
+                "Public transport"
+            ]
+        }
+    }
+]
