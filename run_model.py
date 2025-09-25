@@ -22,8 +22,8 @@ alpaca_prompt = """Below is an instruction that describes a task, paired with an
 inputs = tokenizer(
 [
     alpaca_prompt.format(
-        "What are the key features of a 4-bedroom house in a suburban area?", # instruction
-        "", # input
+        "Generate a detailed description for the following real estate property based on its features and location.",
+        "Located in the heart of the city, Property #1 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
         "", # output - leave this empty for the model to generate
     )
 ], return_tensors="pt").to("cuda")

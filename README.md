@@ -32,3 +32,6 @@ I based the dataset for this model off of one I found for a similar purpose. A p
 -   Experiment trainign on my 2 x 3090 24GB Gaming Computer to see speed improvments.
 -   Expand the real estate dataset with more varied and complex examples.
 -   Evaluate model performance on a dedicated test set.
+
+## Comments
+The 2.4GB model took about 1 hr to train on the 1650S, but the accuracy seems close to useless. Needs more tuning time
