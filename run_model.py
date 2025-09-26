@@ -8,25 +8,15 @@ model, tokenizer = FastLanguageModel.from_pretrained(
 )
 
 # Your prompt formatting for inference
-alpaca_prompt = """Below is an instruction that describes a task, paired with an input that provides further context. Write a response that appropriately completes the request.
-
-### Instruction:
-{}
-
-### Input:
-{}
-
-### Response:
-{}"""
+prompt = """<|user|>
+Located in the heart of the city, Property #1 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.
+<|assistant|>"""
 
 inputs = tokenizer(
-[
-    alpaca_prompt.format(
-        "Generate a detailed description for the following real estate property based on its features and location.",
-        "Located in the heart of the city, Property #1 is a spacious 3-bedroom, 2-bathroom apartment on the 5th floor of a modern high-rise. The property boasts 1,200 square feet of living space, featuring an open-concept kitchen with stainless steel appliances, hardwood flooring throughout, and a private balcony with skyline views. It includes access to amenities such as a fitness center, rooftop pool, and 24/7 concierge services. The property is listed for $450,000 and is within walking distance to shops, restaurants, and public transport.",
-        "", # output - leave this empty for the model to generate
-    )
-], return_tensors="pt").to("cuda")
+    prompt,
+    return_tensors="pt").to("cuda")
 
-outputs = model.generate(**inputs, max_new_tokens=128, use_cache=True)
-print(tokenizer.batch_decode(outputs))
+input_ids_length = inputs.input_ids.shape[1]
+outputs = model.generate(**inputs, max_new_tokens=512, use_cache=True)
+generated_tokens = outputs[:, input_ids_length:]
+print(tokenizer.batch_decode(generated_tokens)[0])

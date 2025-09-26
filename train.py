@@ -30,7 +30,7 @@ if __name__ == "__main__":
     model = FastLanguageModel.get_peft_model(
         model,
         r=16,
-        target_modules=["q_proj", "v_proj"],
+        target_modules=["q_proj", "v_proj", "k_proj", "o_proj", "gate_proj", "up_proj", "down_proj"],
         lora_alpha=16,
         lora_dropout=0,
         bias="none",
@@ -52,8 +52,9 @@ if __name__ == "__main__":
             per_device_train_batch_size=1,
             gradient_accumulation_steps=4,
             warmup_steps=5,
-            max_steps=60,
-            learning_rate=2e-4,
+            # max_steps=120,
+            learning_rate=2e-4, #recommended learning rate for LoRA
+            num_train_epochs=1, # 1-3 is ideal for LoRA. Any more and we risk overfitting
             logging_steps=1,
             optim="adamw_8bit",
             weight_decay=0.01,

@@ -11,6 +11,47 @@ The core of this project involves:
 2.  **Model Fine-Tuning**: Leveraging the [Unsloth](https://github.com/unslothai/unsloth) library for efficient, memory-optimized training of LLMs. (My local machine only has a 1650 Super)
 3.  **Inference and Testing**: Deploying and interacting with the fine-tuned model locally using [Ollama](https://ollama.com/).
 
+## The Data
+This project uses a synthetic dataset of real estate property descriptions. The model is trained to take a natural language description of a property as input and extract key features into a structured JSON format. This JSON output can then be used for various downstream tasks, such as automated property alerts or data analysis.
+
+### Model Input and Output
+Here is an example of the model's expected input and output:
+
+#### Input
+The model takes a plain text description of a property:
+```
+Property #1 is a 3-bedroom, 1-bathroom studio located in University town. It features 1,600 square feet of living space, offering amenities such as Skyline views, Hardwood flooring, Home theater, Heated floors, Smart home system. The property is listed for $2,065,738 and is conveniently close to Cultural centers, Schools, Hospitals, Shops, Farmers market. It is situated on the 16th floor, offering stunning views.
+```
+
+#### Output
+The model outputs a JSON object with the extracted information:
+```json
+{
+    "id": 1,
+    "type": "Studio",
+    "bedrooms": 3,
+    "bathrooms": 1,
+    "size_sqft": 1600,
+    "floor": 16,
+    "features": [
+        "Skyline views",
+        "Hardwood flooring",
+        "Home theater",
+        "Heated floors",
+        "Smart home system"
+    ],
+    "price_usd": 2065738,
+    "location": "University town",
+    "amenities": [
+        "Cultural centers",
+        "Schools",
+        "Hospitals",
+        "Shops",
+        "Farmers market"
+    ]
+}
+```
+
 ## Dependencies
 This project relies on several key technologies.
 
@@ -22,9 +63,6 @@ This project relies on several key technologies.
 -   **NVIDIA GPU**: A CUDA-enabled GPU is required for training.
 -   **CUDA Toolkit**: The project was developed using the CUDA toolkit. It can be installed on Windows via [Chocolatey](https://chocolatey.org/) or directly from NVIDIA's website for other operating systems.
 
-## The Data
-I based the dataset for this model off of one I found for a similar purpose. A prompt is provided continaing a long text about a property, and the model is tasked with extrtacting specific fields of data from the text in JSON format. The JSON can then be used in any other tasks like an automation pipeline to send a user emails when a new property is listed that meets certain criteria. I believe Zillow already has a similar functionality on their website.
-
 ## Future Work
 
 -   Experiment with different base models.
@@ -34,4 +72,5 @@ I based the dataset for this model off of one I found for a similar purpose. A p
 -   Evaluate model performance on a dedicated test set.
 
 ## Comments
-The 2.4GB model took about 1 hr to train on the 1650S, but the accuracy seems close to useless. Needs more tuning time
+**1st Model** - The 2.4GB model took about 1 hr to train on the 1650S, but the model does not understand what the output should look like. Needs more tuning time
+**2nd Model** - Training time increased to 1 full epoch (3.5hrs) and now output is a JSON schema as it's supposed to be. INput was increased to 1000 properties for better variability of inputs.
