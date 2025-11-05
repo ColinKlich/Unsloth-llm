@@ -52,7 +52,7 @@ def initialize_model(
 
     return unsloth_model, tokenizer, max_seq_length
 
-
+# helper function to format training data
 def format_training_data(
     tokenizer,
     dataset,
